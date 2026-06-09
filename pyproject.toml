@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pong-hybrid-rl"
+version = "0.1.0"
+description = "A self-learning Pong agent that blends value-based and policy-based reinforcement learning — playable in your terminal."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "yashasviudayan-py" }]
+keywords = ["reinforcement-learning", "pong", "q-learning", "policy-gradient", "game", "rl"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Games/Entertainment :: Arcade",
+]
+# No third-party runtime dependencies — pure Python standard library.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yashasviudayan-py/pong-hybrid-rl"
+Repository = "https://github.com/yashasviudayan-py/pong-hybrid-rl"
+Issues = "https://github.com/yashasviudayan-py/pong-hybrid-rl/issues"
+
+[project.scripts]
+pong-play = "play_terminal_game:main"
+
+[tool.setuptools]
+py-modules = [
+    "train",
+    "play_terminal_game",
+    "play_next_game",
+    "learn_from_real_data",
+    "generate_test_data",
+]
+packages = ["pong_rl"]
