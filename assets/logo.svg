@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Pong Hybrid RL logo">
+  <defs>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#160b3a"/>
+      <stop offset="1" stop-color="#06040f"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38f9d7"/>
+      <stop offset="0.5" stop-color="#43e7ff"/>
+      <stop offset="1" stop-color="#ff5edf"/>
+    </linearGradient>
+    <linearGradient id="lc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ffbf1"/>
+      <stop offset="1" stop-color="#1f9bff"/>
+    </linearGradient>
+    <linearGradient id="rc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff7ae0"/>
+      <stop offset="1" stop-color="#b026ff"/>
+    </linearGradient>
+    <radialGradient id="bg2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#fff3a8"/>
+      <stop offset="1" stop-color="#ff9b3d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="g2" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="36" y="36" width="440" height="440" rx="104" fill="url(#badge)" stroke="url(#ring)" stroke-width="10"/>
+
+  <!-- center net -->
+  <g fill="#3a2f6b">
+    <rect x="250" y="120" width="12" height="40" rx="6"/>
+    <rect x="250" y="180" width="12" height="40" rx="6"/>
+    <rect x="250" y="240" width="12" height="40" rx="6"/>
+    <rect x="250" y="300" width="12" height="40" rx="6"/>
+  </g>
+
+  <!-- paddles -->
+  <rect x="104" y="180" width="26" height="150" rx="13" fill="url(#lc)" filter="url(#g2)"/>
+  <rect x="382" y="170" width="26" height="150" rx="13" fill="url(#rc)" filter="url(#g2)"/>
+
+  <!-- ball -->
+  <circle cx="256" cy="262" r="58" fill="url(#bg2)"/>
+  <circle cx="256" cy="262" r="24" fill="#fffbe6"/>
+
+  <text x="256" y="430" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif"
+        font-size="58" font-weight="800" letter-spacing="6" fill="url(#ring)">RL</text>
+</svg>
